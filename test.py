@@ -1,3 +1,8 @@
+"""数学工具模块。
+
+提供常用的基本数学运算函数，包括加减乘除、取模、幂运算和开方等。
+"""
+
 def add(a: int | float, b: int | float) -> int | float:
     """Return the sum of two numbers."""
     return a + b
