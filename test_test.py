@@ -42,3 +42,49 @@ def test_power():
 
 def test_root():
     assert root(8, 3) == pytest.approx(2.0)
+
+
+def test_divide_non_integer_quotient():
+    assert divide(10, 3) == pytest.approx(3.3333333333333335)
+
+
+def test_divide_negative():
+    assert divide(-10, 2) == -5.0
+
+
+def test_multiply_by_zero():
+    assert multiply(5, 0) == 0
+
+
+def test_multiply_negative():
+    assert multiply(-3, 4) == -12
+
+
+def test_subtract_negative_result():
+    assert subtract(3, 10) == -7
+
+
+def test_power_zero_exponent():
+    assert power(5, 0) == 1
+
+
+def test_power_negative_exponent():
+    assert power(2, -1) == pytest.approx(0.5)
+
+
+def test_root_square():
+    assert root(4, 2) == pytest.approx(2.0)
+
+
+def test_modulus_negative_dividend():
+    assert modulus(-10, 3) == 2
+
+
+def test_modulus_by_zero():
+    with pytest.raises(ZeroDivisionError):
+        modulus(10, 0)
+
+
+def test_root_zero_degree():
+    with pytest.raises(ZeroDivisionError):
+        root(8, 0)
