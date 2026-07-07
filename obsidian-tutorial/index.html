@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obsidian 完整学习教程</title>
+  <style>
+    :root {
+      --bg: #1e1e2e;
+      --card: #2a2a3d;
+      --text: #cdd6f4;
+      --muted: #a6adc8;
+      --accent: #cba6f7;
+      --border: #45475a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 2rem; color: var(--accent); }
+    .subtitle { color: var(--muted); margin-top: 0.5rem; }
+    section { margin-bottom: 2rem; }
+    h2 { font-size: 1rem; color: var(--accent); margin-bottom: 0.75rem; letter-spacing: 0.05em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0.75rem; }
+    a.card {
+      display: block; background: var(--card); border: 1px solid var(--border);
+      border-radius: 8px; padding: 1rem; text-decoration: none; color: var(--text);
+      transition: border-color 0.2s;
+    }
+    a.card:hover { border-color: var(--accent); }
+    .num { color: var(--accent); font-weight: 600; }
+    .desc { color: var(--muted); font-size: 0.85rem; margin-top: 0.25rem; }
+    footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border); text-align: center; color: var(--muted); font-size: 0.85rem; }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Obsidian 完整学习教程</h1>
+    <p class="subtitle">7 大分类 · 25 章 · 中文小白版</p>
+  </header>
+
+  <section>
+    <h2>01 - 入门基础</h2>
+    <div class="grid">
+      <a class="card" href="01-入门基础/01-Obsidian是什么.md"><span class="num">01</span> Obsidian 是什么<div class="desc">概念、与 Notion 对比</div></a>
+      <a class="card" href="01-入门基础/02-安装与创建库.md"><span class="num">02</span> 安装与创建库<div class="desc">Vault、首次设置</div></a>
+      <a class="card" href="01-入门基础/03-界面与基础操作.md"><span class="num">03</span> 界面与基础操作<div class="desc">编辑模式、分屏</div></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>02 - 笔记与 Markdown</h2>
+    <div class="grid">
+      <a class="card" href="02-笔记与Markdown/04-Markdown语法.md"><span class="num">04</span> Markdown 语法<div class="desc">标题、Callout、表格</div></a>
+      <a class="card" href="02-笔记与Markdown/05-链接与反向链接.md"><span class="num">05</span> 链接与反向链接<div class="desc">双链、嵌入、MOC</div></a>
+      <a class="card" href="02-笔记与Markdown/06-标签文件夹与属性.md"><span class="num">06</span> 标签与属性<div class="desc">#tag、YAML</div></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>03 - 核心功能</h2>
+    <div class="grid">
+      <a class="card" href="03-核心功能/07-图谱与大纲.md"><span class="num">07</span> 图谱与大纲<div class="desc">Graph、Local Graph</div></a>
+      <a class="card" href="03-核心功能/08-搜索与命令面板.md"><span class="num">08</span> 搜索与命令面板<div class="desc">Ctrl+P、搜索运算符</div></a>
+      <a class="card" href="03-核心功能/09-模板与日记.md"><span class="num">09</span> 模板与日记<div class="desc">Templates、Daily notes</div></a>
+      <a class="card" href="03-核心功能/10-Canvas画布.md"><span class="num">10</span> Canvas 画布<div class="desc">无限白板</div></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>04 - Bases 与数据库 ⭐ 2026</h2>
+    <div class="grid">
+      <a class="card" href="04-Bases与数据库/11-属性Properties详解.md"><span class="num">11</span> 属性 Properties<div class="desc">YAML、类型、schema</div></a>
+      <a class="card" href="04-Bases与数据库/12-Bases数据库视图.md"><span class="num">12</span> Bases 数据库视图<div class="desc">Table、Cards、筛选</div></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>05 - 插件生态</h2>
+    <div class="grid">
+      <a class="card" href="05-插件生态/13-核心插件.md"><span class="num">13</span> 核心插件<div class="desc">官方内置一览</div></a>
+      <a class="card" href="05-插件生态/14-社区插件推荐.md"><span class="num">14</span> 社区插件推荐<div class="desc">Tasks、Templater</div></a>
+      <a class="card" href="05-插件生态/15-主题与外观.md"><span class="num">15</span> 主题与外观<div class="desc">主题、CSS</div></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>06 - 同步与发布</h2>
+    <div class="grid">
+      <a class="card" href="06-同步与发布/16-Obsidian-Sync.md"><span class="num">16</span> Obsidian Sync<div class="desc">多端同步</div></a>
+      <a class="card" href="06-同步与发布/17-Publish发布.md"><span class="num">17</span> Publish 发布<div class="desc">公开网站</div></a>
+      <a class="card" href="06-同步与发布/18-移动端.md"><span class="num">18</span> 移动端<div class="desc">Mobile 2.0</div></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>07 - 方法论与工作流</h2>
+    <div class="grid">
+      <a class="card" href="07-方法论与工作流/19-PARA与Zettelkasten.md"><span class="num">19</span> PARA 与 Zettelkasten<div class="desc">知识管理方法</div></a>
+      <a class="card" href="07-方法论与工作流/20-知识管理工作流.md"><span class="num">20</span> 知识管理工作流<div class="desc">阅读、项目、周回顾</div></a>
+      <a class="card" href="07-方法论与工作流/21-与Cursor配合使用.md"><span class="num">21</span> 与 Cursor 配合<div class="desc">笔记 + AI 编程</div></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>08 - 速查与进阶</h2>
+    <div class="grid">
+      <a class="card" href="08-速查与进阶/22-快捷键速查表.md"><span class="num">22</span> 快捷键速查表<div class="desc">Win / Mac</div></a>
+      <a class="card" href="08-速查与进阶/23-最佳实践.md"><span class="num">23</span> 最佳实践<div class="desc">库结构、维护</div></a>
+      <a class="card" href="08-速查与进阶/24-常见问题FAQ.md"><span class="num">24</span> 常见问题 FAQ<div class="desc">排错</div></a>
+      <a class="card" href="08-速查与进阶/25-参考资源.md"><span class="num">25</span> 参考资源<div class="desc">官方链接</div></a>
+    </div>
+  </section>
+
+  <footer>
+    <p><a href="README.md">Markdown 总目录</a> · <a href="https://help.obsidian.md" target="_blank">Obsidian 官方文档</a></p>
+    <p style="margin-top:0.5rem;">2026年7月</p>
+  </footer>
+</body>
+</html>

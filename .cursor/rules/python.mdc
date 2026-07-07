@@ -1,0 +1,11 @@
+---
+description: Python 练习项目规范
+globs: ["**/*.py"]
+alwaysApply: false
+---
+
+- 使用 Python 3.11+，函数必须有 type hints 和 docstring
+- 测试用 pytest，测试文件命名 test_*.py
+- divide 除零必须 raise ValueError("除数不能为 0")，不要用 ZeroDivisionError
+- 函数之间空一行，符合 PEP 8
+- 改动尽量小，只改任务相关文件
