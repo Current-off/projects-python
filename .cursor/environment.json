@@ -1,0 +1,5 @@
+{
+  "snapshot": "python-3.13",
+  "install": "pip install pytest",
+  "start": "python -m pytest test_test.py -v"
+}
