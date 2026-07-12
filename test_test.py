@@ -19,12 +19,32 @@ def test_multiply():
     assert multiply(3, 4) == 12
 
 
+def test_multiply_by_zero():
+    assert multiply(5, 0) == 0
+
+
+def test_multiply_negative():
+    assert multiply(-3, 4) == -12
+
+
 def test_subtract():
     assert subtract(10, 3) == 7
 
 
+def test_subtract_negative_result():
+    assert subtract(3, 10) == -7
+
+
 def test_divide():
     assert divide(10, 2) == 5.0
+
+
+def test_divide_floats():
+    assert divide(7, 2) == 3.5
+
+
+def test_divide_negative():
+    assert divide(-10, 2) == -5.0
 
 
 def test_divide_by_zero():
@@ -32,13 +52,49 @@ def test_divide_by_zero():
         divide(10, 0)
 
 
+def test_divide_by_float_zero():
+    with pytest.raises(ValueError, match="除数不能为 0"):
+        divide(10, 0.0)
+
+
 def test_modulus():
     assert modulus(10, 3) == 1
+
+
+def test_modulus_negative():
+    assert modulus(-10, 3) == 2
+
+
+def test_modulus_by_zero():
+    with pytest.raises(ZeroDivisionError):
+        modulus(10, 0)
+
+
+def test_modulus_by_float_zero():
+    with pytest.raises(ZeroDivisionError):
+        modulus(10, 0.0)
 
 
 def test_power():
     assert power(2, 3) == 8
 
 
+def test_power_zero_exponent():
+    assert power(5, 0) == 1
+
+
+def test_power_negative_exponent():
+    assert power(2, -1) == pytest.approx(0.5)
+
+
 def test_root():
     assert root(8, 3) == pytest.approx(2.0)
+
+
+def test_root_square():
+    assert root(9, 2) == pytest.approx(3.0)
+
+
+def test_root_zero_degree():
+    with pytest.raises(ZeroDivisionError):
+        root(8, 0)
